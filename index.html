@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秀美江西旅游-首页</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei"}
+        nav{background:#1a6b58;padding:18px 5%;}
+        nav a{color:#fff;text-decoration:none;margin:0 15px;font-size:17px;}
+        nav a:hover{color:#e6b849;}
+        .banner{height:450px;background:url("鄱阳湖日落航拍.jpg") center/cover;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;}
+        .banner h1{font-size:48px;text-shadow:2px 2px 8px #333;}
+        .banner p{font-size:22px;margin-top:12px;}
+        .intro{width:90%;margin:50px auto;line-height:1.8;font-size:17px;color:#333;}
+        .intro h2{color:#1a6b58;margin-bottom:15px;border-left:5px solid #e6b849;padding-left:10px;}
+        .card-box{width:90%;margin:0 auto 60px;display:flex;gap:25px;flex-wrap:wrap;justify-content:center;}
+        .card{width:320px;border:1px solid #eee;border-radius:8px;overflow:hidden;box-shadow:0 3px 10px #ddd;}
+        .card img{width:100%;height:220px;object-fit:cover;}
+        .card-text{padding:15px;}
+        .card-text h3{color:#1a6b58;margin-bottom:8px;}
+        footer{background:#222;color:#aaa;text-align:center;padding:25px;margin-top:30px;}
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="scenic.html">热门景点</a>
+        <a href="food.html">赣味美食</a>
+        <a href="#">旅行攻略</a>
+        <a href="#">联系我们</a>
+    </nav>
+
+    <!-- 首屏轮播 -->
+    <div class="banner">
+        <div>
+            <h1>赣鄱山水，秀美江西</h1>
+            <p>踏遍千山，独恋赣江风月</p>
+        </div>
+    </div>
+
+    <!-- 江西简介 -->
+    <div class="intro">
+        <h2>走进江西</h2>
+        <p>江西，别称赣鄱大地，长江中下游江南腹地，名山、名楼、古村、碧水齐聚一身。北拥鄱阳湖浩渺烟波，西倚庐山云雾仙境，东藏婺源徽派古村，省会南昌英雄城底蕴厚重，景德镇千年瓷文化名扬世界。
+        <br>这里不止有山水风光，更是红色革命摇篮、千年文脉故土，四季皆可出游，春看花、夏避暑、秋晒秋、冬赏雪。</p>
+    </div>
+
+    <!-- 景点卡片 -->
+    <div class="card-box">
+        <div class="card">
+            <img src="庐山五老峰云海.jpg" alt="庐山云海">
+            <div class="card-text">
+                <h3>庐山风景区</h3>
+                <p>世界文化遗产，云雾缭绕避暑胜地</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="婺源篁岭晒秋全景.jpg" alt="篁岭晒秋">
+            <div class="card-text">
+                <h3>婺源篁岭</h3>
+                <p>中国最美乡村，晒秋网红打卡地</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="滕王阁夜景.jpg" alt="滕王阁">
+            <div class="card-text">
+                <h3>南昌滕王阁</h3>
+                <p>江南三大名楼，王勃《滕王阁序》传世</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>江西文旅官方推荐游览平台 | 地址：江西省南昌市红谷滩文旅大厦</p>
+        <p style="margin-top:8px;">©2026 秀美江西旅游网 版权所有</p>
+    </footer>
+</body>
+</html>
